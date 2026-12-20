@@ -92,23 +92,17 @@
     ],
     "dreamversePosters": [
         {
-            "id": "horizon",
-            "name": "Beyond The Horizon",
-            "image": "https://images.squarespace-cdn.com/content/658a609156fc0e15b49ccc89/ff6940e7-1538-44b4-aad3-478bbac40bc8/beyond_the_horizon.jpg"
+            "id": "candy",
+            "name": "Candy Kingdom",
+            "image": "https://images.squarespace-cdn.com/content/658a609156fc0e15b49ccc89/bd98c02e-6438-49fb-a767-62780cdc5c04/%E7%94%9C%E8%9C%9C%E5%B9%BB%E5%B2%9B-%E8%8B%B1%E6%96%87%E7%89%88-%E5%AE%A2%E6%88%B7%E6%96%B9logo.jpg?content-type=image%2Fjpeg"
         },
         {
-            "id": "thrilling",
-            "name": "Thrilling Journey",
-            "image": "https://images.squarespace-cdn.com/content/658a609156fc0e15b49ccc89/776a6fa1-a699-4d8f-8df7-90eff29f59dc/thrilling_journey.jpg"
+            "id": "space",
+            "name": "Space Elevator",
+            "image": "https://images.squarespace-cdn.com/content/658a609156fc0e15b49ccc89/ecad75dc-2b16-4e30-b6c9-834bb2b0720f/%E5%A4%AA%E7%A9%BA%E7%94%B5%E6%A2%AF-%E8%8B%B1%E6%96%87%E7%89%88-%E5%AE%A2%E6%88%B7%E6%96%B9logo.jpg?content-type=image%2Fjpeg"
         }
     ],
     "dreamcoasterPosters": [
-        {
-            "id": "toy",
-            "name": "Toy Kingdom Adventure",
-            "image": "https://images.squarespace-cdn.com/content/658a609156fc0e15b49ccc89/9f7dcdfe-9695-4bbe-b2d0-b2b0e7111786/toy.jpg",
-            "location": "Docklands"
-        },
         {
             "id": "nightmare",
             "name": "Nightmare Rollercoaster",
